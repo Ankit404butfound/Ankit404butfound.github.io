@@ -1,0 +1,13 @@
+{
+  "title": "Stories That Shaped History",
+  "description": "Extraordinary lives. Remarkable stories. People worth remembering.",
+  "biographies": [
+    {
+      "id": "indra-lal-roy",
+      "title": "2 दिसम्बर / जन्म दिवस — इंद्र लाल रॉय: 19 साल की उम्र में शहीद पायलट, जिसने 13 दिन में 10 जहाज मार गिराए",
+      "description": "पहले विश्व युद्ध में अपनी बहादुरी और कुशलता से इतिहास रचने वाले भारतीय पायलट की कहानी।",
+      "image": "images/indra-lal-roy/image1.webp",
+      "url": "biography.html?id=indra-lal-roy"
+    }
+  ]
+}
