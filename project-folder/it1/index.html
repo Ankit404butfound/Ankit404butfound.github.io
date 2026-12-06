@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f6f2e9" />
+  <meta name="description" content="An editorial archive of extraordinary lives and remarkable stories." />
+  <title>Stories That Shaped History</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="/" aria-label="Stories That Shaped History home"><span class="wordmark-mark">H</span><span>THE HISTORY<br>ARCHIVE</span></a>
+    <nav class="main-nav" aria-label="Main navigation"><a class="active" href="/">Discover</a><a href="#collection">The collection</a><a href="#about">About</a></nav>
+    <a class="header-note" href="#collection">A living collection <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="index-hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> PEOPLE · STORIES · HISTORY</div>
+      <h1 id="page-title">Stories that<br><em>shaped history.</em></h1>
+      <div class="hero-bottom">
+        <p id="page-description">Extraordinary lives. Remarkable stories.<br>People worth remembering.</p>
+        <div class="hero-index"><span>AN INDEPENDENT ARCHIVE</span><strong id="story-count">001</strong></div>
+      </div>
+      <div class="hero-rule"></div>
+    </section>
+
+    <section class="collection-section" id="collection">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyebrow-line"></span> THE COLLECTION</div><h2>Explore the stories</h2></div>
+        <label class="search-box"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search biographies" aria-label="Search biographies"><kbd>⌘ K</kbd></label>
+      </div>
+      <div class="collection-meta"><span id="results-label">ALL STORIES</span><span>READ, DISCOVER, REMEMBER</span></div>
+      <div class="story-grid" id="story-grid" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>No stories match your search. Try another name or phrase.</p>
+    </section>
+
+    <section class="about-strip" id="about"><span class="about-number">01 /</span><p>A growing collection of lives, ideas and moments that deserve to be remembered.</p><span class="about-flourish">✳</span></section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark footer-mark" href="/"><span class="wordmark-mark">H</span><span>THE HISTORY<br>ARCHIVE</span></a><span>Made for the stories that stay with us.</span><span>© <span id="year"></span> THE HISTORY ARCHIVE</span></footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
